@@ -24,4 +24,13 @@ typedef struct {
     int value;
 } Variable;
 
+int findVariable(char *name);
+void addVariable(char *name, int value);
+int getVariableValue(char *name);
+int tokenize(char *line, Token tokens[]);
+int evaluateExpression(Token tokens[], int start, int end);
+void parseDeclaration(Token tokens[], int count);
+void parsePrint(Token tokens[], int count);
+
+
 #endif
